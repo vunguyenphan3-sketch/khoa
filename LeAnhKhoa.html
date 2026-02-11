@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo Tường 12D5 - Nguyễn Lê Anh Khoa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Charm:wght@400;700&family=Mali:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --main-pink: #d4418e; /* Màu chính của Anh Khoa */
+            --sub-purple: #5f2c82;
+            --light-pink: #fdf2f8;
+            --border-color: #ffdae9;
+            --white: #ffffff;
+        }
+
+        body {
+            background-color: var(--light-pink);
+            font-family: 'Mali', cursive;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Khung viền báo tường */
+        .bao-tuong {
+            max-width: 850px;
+            width: 100%;
+            background: var(--white);
+            border: 10px double var(--main-pink);
+            border-radius: 20px;
+            box-shadow: 0 0 30px rgba(212, 65, 142, 0.2);
+            position: relative;
+            padding-bottom: 40px;
+            overflow: hidden;
+        }
+
+        /* Trang trí góc bằng len và hoa */
+        .bao-tuong::before {
+            content: "🧶"; font-size: 50px; position: absolute; top: -10px; left: -10px; z-index: 2;
+        }
+        .bao-tuong::after {
+            content: "🌹"; font-size: 50px; position: absolute; bottom: -10px; right: -10px; z-index: 2;
+        }
+
+        /* Header phong cách Anh Khoa */
+        header {
+            background: linear-gradient(135deg, var(--sub-purple), var(--main-pink));
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            border-bottom: 5px solid var(--border-color);
+        }
+
+        header h1 {
+            font-family: 'Charm', cursive;
+            font-size: 3.2rem;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            background: rgba(255,255,255,0.2);
+            display: inline-block;
+            padding: 5px 20px;
+            border-radius: 20px;
+        }
+
+        section { padding: 25px; }
+
+        h2 {
+            color: var(--main-pink);
+            border-left: 8px solid var(--main-pink);
+            padding-left: 15px;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            background: var(--light-pink);
+            border-radius: 0 10px 10px 0;
+        }
+
+        /* Thời khóa biểu 12D5 */
+        .table-container {
+            overflow-x: auto;
+            border: 3px solid var(--main-pink);
+            border-radius: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th {
+            background-color: var(--main-pink);
+            color: white;
+            padding: 12px;
+        }
+
+        td {
+            border: 1px solid var(--border-color);
+            padding: 10px;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        tr:nth-child(even) { background-color: #fff5f8; }
+
+        /* Box nội dung sở thích */
+        .box-info {
+            background: #fffafa;
+            border: 2px dashed var(--main-pink);
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+
+        /* Góc Thơ cho Anh Khoa */
+        .poem-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .poem-item {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+        
+        .poem-item:hover { transform: translateY(-5px); }
+
+        .poem-img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            border: 3px solid var(--light-pink);
+        }
+
+        .poem-text {
+            font-style: italic;
+            color: #444;
+            line-height: 1.8;
+            white-space: pre-line;
+        }
+
+        .btn-contact {
+            display: inline-block;
+            background: var(--main-pink);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--main-pink);
+            font-size: 0.9rem;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .poem-grid { grid-template-columns: 1fr; }
+            header h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="bao-tuong">
+    <header>
+        <h1>Nguyễn Lê Anh Khoa 🧶</h1>
+        <div class="subtitle">12D5 - "Vui khỏe bình an, lan tỏa tích cực"</div>
+    </header>
+
+    <section>
+        <h2>📅 Thời Khóa Biểu 12D5</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tiết</th>
+                        <th>Thứ 2</th>
+                        <th>Thứ 3</th>
+                        <th>Thứ 4</th>
+                        <th>Thứ 5</th>
+                        <th>Thứ 6</th>
+                        <th>Thứ 7</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>HĐTN-HN</td><td>Tin học</td><td>Ngữ văn</td><td>Toán</td><td>GD KT&PL</td><td>Địa lý</td></tr>
+                    <tr><td>2</td><td>GD LSĐP</td><td>Tin học</td><td>Ngữ văn</td><td>Toán</td><td>GD KT&PL</td><td>Địa lý</td></tr>
+                    <tr><td>3</td><td>Lịch sử</td><td>Ngoại ngữ</td><td>GD Thể chất</td><td>Ngoại ngữ</td><td>Lịch sử</td><td>Ngữ văn</td></tr>
+                    <tr><td>4</td><td>Hóa học</td><td>Toán HT</td><td>Toán</td><td>Ngoại ngữ</td><td>Văn HT</td><td>GD Thể chất</td></tr>
+                    <tr><td>5</td><td>Hóa học</td><td>Toán HT</td><td>Toán</td><td>Ngữ văn</td><td>Văn HT</td><td>HĐTN-HN</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section>
+        <h2>🎯 Tâm Tình & Mục Tiêu</h2>
+        <div class="box-info">
+            <p><strong>✨ Thế giới của mình:</strong> Mình yêu những món đồ thủ công tỉ mỉ như <b>móc len</b>, thích cảm giác nhìn những bông hoa tự tay <b>trồng</b> nở rộ. Với mình, niềm vui đơn giản là nghe nhạc và lưu giữ khoảnh khắc qua những bức ảnh selfie.</p>
+            <p><strong>🚀 Ước vọng 2026:</strong> Hoàn thành tốt chương trình lớp 12, đạt kết quả cao trong các kỳ thi sắp tới. Luôn giữ tinh thần lạc quan và mang năng lượng hồng đến mọi người xung quanh.</p>
+            <center><a href="#" class="btn-contact">Kết nối cùng Anh Khoa</a></center>
+        </div>
+    </section>
+
+    <section>
+        <h2>📜 Góc Thơ Anh Khoa</h2>
+        <div class="poem-grid">
+            <div class="poem-item">
+                <img src="https://images.unsplash.com/photo-1610414902289-409951676f41?auto=format&fit=crop&w=400" alt="Móc len" class="poem-img">
+                <p style="font-weight: bold; color: var(--main-pink);">Sợi Len Kỷ Niệm</p>
+                <p class="poem-text">
+                    "Từng mũi kim đan dệt mộng mơ
+                    Sợi len hồng thắm chẳng phai mờ
+                    Tuổi trẻ mười hai bao hoài bão
+                    Gói trọn vào trong những vần thơ."
+                </p>
+            </div>
+            <div class="poem-item">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=400" alt="Hoa" class="poem-img">
+                <p style="font-weight: bold; color: var(--main-pink);">Nắng Mai 12D5</p>
+                <p class="poem-text">
+                    "Trồng đóa hoa xinh đợi nắng về
+                    Đường đời vạn dặm chẳng mải mê
+                    Bình an vui khỏe tâm luôn sáng
+                    Vững bước tương lai, thỏa nguyện thề."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 | DESIGNED BY FANG | 12D5 - Nguyễn Lê Anh Khoa</p>
+    </footer>
+</div>
+
+</body>
+</html>
